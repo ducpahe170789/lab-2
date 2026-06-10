@@ -1,0 +1,6 @@
+.carousel-img {
+    height: 650px;
+
+    object-fit: cover;
+    padding-top: 20px;
+}
